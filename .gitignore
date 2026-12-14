@@ -1,0 +1,14 @@
+_film_cache/
+.geodesics_*.pkl
+.venv/
+__pycache__/
+*.mp4
+*.mp3
+*.wav
+_film_part*
+_film_parts.txt
+*.progress
+giants/*.png
+giants/*.jpg
+giants/*.jpeg
+giants/*.webp

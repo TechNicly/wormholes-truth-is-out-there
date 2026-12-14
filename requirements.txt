@@ -1,0 +1,8 @@
+numpy>=1.26
+pyvista>=0.44
+imageio>=2.34
+imageio-ffmpeg>=0.5
+scipy>=1.10
+pillow>=10.1
+opencv-python>=4.8
+matplotlib>=3.8
